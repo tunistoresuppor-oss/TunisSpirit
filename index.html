@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TunisSpirit - The Soul of Tunisia</title>
+    <link rel="icon" href="C:\Users\medal\Downloads\OUR-removebg-preview.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="gradient-bg min-h-screen text-white">
+    <!-- Header Section -->
+    <header class="header-gradient shadow-xl py-6 px-4">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <!-- Logo and Title -->
+                <div class="relative inline-block">
+                    <div class="relative z-10">
+                        <h1 class="text-4xl font-extrabold">
+                            <span class="text-red-600">Tunis</span><span class="text-white">Spirit</span>
+                        </h1>
+                        <p class="text-gray-300 text-sm mt-1">The Soul of Tunisia</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-6 mt-4 md:mt-0">
+                    <a href="#map" class="text-gray-300 hover:text-amber-500 transition font-medium">Map</a>
+                    <a href="#governorates" class="text-gray-300 hover:text-amber-500 transition font-medium">Governorates</a>
+                    <a href="#history" class="text-gray-300 hover:text-amber-500 transition font-medium">History</a>
+                    <a href="#cuisine" class="text-gray-300 hover:text-amber-500 transition font-medium">Cuisine</a>
+                    <a href="#culture" class="text-gray-300 hover:text-amber-500 transition font-medium">Culture</a>
+                    <a href="#dialect" class="text-gray-300 hover:text-amber-500 transition font-medium">Dialect</a>
+                    <a href="#volunteer" class="text-gray-300 hover:text-amber-500 transition font-medium">Volunteer</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (optional toggle needed for interactivity) -->
+        <div id="mobile-menu" class="md:hidden bg-white dark:bg-gray-800 py-2 px-4 shadow-lg hidden">
+            <div class="flex flex-col space-y-3">
+                <a href="#map" class="text-gray-300 hover:text-amber-500 transition font-medium">Map</a>
+                <a href="#governorates" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">Governorates</a>
+                <a href="#history" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">History</a>
+                <a href="#cuisine" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">Cuisine</a>
+                <a href="#culture" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">Culture</a>
+                <a href="#dialect" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">Dialect</a>
+                <a href="#volunteer" class="text-gray-700 dark:text-gray-300 hover:text-amber-600 transition py-2">Volunteer</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 md:py-32 fade-in">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">Welcom to our </h2>
+            <h3 class="text-red-600 md:text-6xl font-bold mb-6">Tunisia </h3>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">A journey through culture, history, and natural beauty</p>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">This Websit maked By Adem Grira and Abdalah Fatnassi.</p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#governorates" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg font-medium transition shadow-lg">Explore Tunisia</a>
+            </div>
+        </div>
+    </section>
+    <!-- Tunisia Map Section -->
+<section id="map" class="min-h-screen flex items-center justify-center bg-white dark:bg-gray-900 py-16">
+    <div class="text-center">
+        <h2 class="text-3xl font-bold mb-12 text-gray-800 dark:text-white">Explore Tunisia</h2>
+
+        <!-- Centered Map Card -->
+        <div class="governorate-card max-w-md bg-white dark:bg-gray-700 rounded-xl shadow-lg overflow-hidden mx-auto">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.w6S9pRpF39_zXC4J364v4QHaHz?cb=12&w=1898&h=2000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tunisia Map">
+            <div class="p-6">
+                <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Tunisia Map</h3>
+                <p class="text-gray-600 dark:text-gray-300 mb-4">
+                    Map of Tunisia showing its geographical location and regions.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+     
+    <!-- Governorates Section -->
+    <section id="governorates" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white">Historical places you must visit in Tunisia</h2>
+            
+            
+            
+            <!-- Governorate Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tunis Governorate Card -->
+                <div class="governorate-card bg-white dark:bg-gray-700 rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://media.licdn.com/dms/image/D4E12AQEDKGJfZ6u77w/article-cover_image-shrink_600_2000/0/1660235402308?e=2147483647&v=beta&t=VnwM5cU8LCR_39dR4wElBbyjaM6gPifKyjBFvjJfGrc" alt="">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">El jem</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Ancient Roman amphitheater, majestic ruins, echoes of gladiator battles.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Medina</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Bardo Museum</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Couscous</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sousse Governorate Card -->
+                <div class="governorate-card bg-white dark:bg-gray-700 rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://th.bing.com/th/id/R.1b4e6de5b54020fec29cd8bb1c177e17?rik=Ttdr3x%2bmo5hgFw&riu=http%3a%2f%2fjftrumm.com%2fwp-content%2fuploads%2f2014%2f10%2fDSC08801e.jpg&ehk=JvdwJaL%2fRtg2w50XjgGXhLf%2b6R%2fDyDh8aCPtmeOpR1g%3d&risl=&pid=ImgRaw&r=0" alt="">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Dougga</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Well-preserved Roman city, hilltop views, temples, mosaics, timeless grandeur.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Ribat</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Beaches</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Seafood</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tataouine Governorate Card -->
+                <div class="governorate-card bg-white dark:bg-gray-700 rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://th.bing.com/th/id/R.2fa8b5b8eedac67d140f2ac62e320de9?rik=qm6CcR0Jbhk5Lg&pid=ImgRaw&r=0" alt="">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Tataouine</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Desert town, Berber villages, Star Wars sites, ksour, surreal landscapes.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Ksour</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Berber Culture</span>
+                            <span class="bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-100 text-xs px-2 py-1 rounded">Star Wars</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History & Civilizations Section -->
+    <section id="history" class="py-16 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white">History & Civilizations</h2>
+            
+            <!-- Timeline -->
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline-item pl-8 md:pl-12 pb-12">
+                    <div class="bg-amber-50 dark:bg-amber-900/20 p-6 rounded-lg shadow">
+                        <div class="absolute -left-2 md:-left-3 top-0 w-4 h-4 rounded-full bg-amber-500 border-4 border-white dark:border-gray-900"></div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Ancient Carthage (814 BC - 146 BC)</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Founded by Phoenician settlers, Carthage became a major power in the Mediterranean before its defeat in the Punic Wars.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item pl-8 md:pl-12 pb-12">
+                    <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg shadow">
+                        <div class="absolute -left-2 md:-left-3 top-0 w-4 h-4 rounded-full bg-blue-500 border-4 border-white dark:border-gray-900"></div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Roman Africa (146 BC - 439 AD)</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Tunisia became a prosperous Roman province known for its agriculture, cities, and architecture.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item pl-8 md:pl-12 pb-12">
+                    <div class="bg-green-50 dark:bg-green-900/20 p-6 rounded-lg shadow">
+                        <div class="absolute -left-2 md:-left-3 top-0 w-4 h-4 rounded-full bg-green-500 border-4 border-white dark:border-gray-900"></div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Islamic Period (7th Century Onwards)</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Introduction of Islam and Arab culture, establishment of great dynasties like the Aghlabids and Fatimids.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item pl-8 md:pl-12">
+                    <div class="bg-purple-50 dark:bg-purple-900/20 p-6 rounded-lg shadow">
+                        <div class="absolute -left-2 md:-left-3 top-0 w-4 h-4 rounded-full bg-purple-500 border-4 border-white dark:border-gray-900"></div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800 dark:text-white">Modern Tunisia (1956 - Present)</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Independence from France and development as a modern nation with rich cultural heritage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Cuisine Section -->
+    <section id="cuisine" class="py-16 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white">Tunisian Cuisine</h2>
+            
+            <!-- Featured Recipe -->
+            <div class="max-w-4xl mx-auto mb-12">
+                <div class="recipe-card bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://assets.afcdn.com/recipe/20250304/158702_w1024h768c1cx3306cy2204cxt0cyt0cxb6612cyb4408.jpg" alt="">
+                    <div class="md:flex">
+                        <div class="md:w-1/2 p-6">
+                            <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Couscous</h3>
+                            <p class="text-gray-600 dark:text-gray-300 mb-4">The national dish of Tunisia, traditionally served on Fridays and special occasions with vegetables, meat, and a flavorful broth.</p>
+                            <div class="flex items-center text-amber-600 mb-4">
+                                <i class="fas fa-utensils mr-2"></i>
+                                <span>Main Course</span>
+                            </div>
+                            <div class="flex items-center text-gray-600 dark:text-gray-300 mb-4">
+                                <i class="fas fa-clock mr-2"></i>
+                                <span>Preparation: 45 minutes</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Recipe Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <!-- Recipe Card -->
+                <div class="recipe-card bg-white dark:bg-gray-800 rounded-xl shadow overflow-hidden">
+                    <img src="https://www.foodandwine.com/thmb/OCxvnEqdn1HOS7ehoH9ZmdKrROs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Tunisian-Brik-Breakfast-Pastry-FT-RECIPE0422-3720e1c5f3004608b6016832589c2b50.jpg" alt="">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Brik</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm mb-4">Crispy pastry filled with egg, tuna, and capers.</p>
+                        
+                    </div>
+                </div>
+                
+                <!-- Recipe Card -->
+                <div class="recipe-card bg-white dark:bg-gray-800 rounded-xl shadow overflow-hidden">
+                   <img src="https://i.ytimg.com/vi/Fri6k5e2Pd4/maxresdefault.jpg" alt="">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Lablabi</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm mb-4">Chickpea soup typically eaten for breakfast.</p>
+                        
+                    </div>
+                </div>
+                
+                <!-- Recipe Card -->
+                <div class="recipe-card bg-white dark:bg-gray-800 rounded-xl shadow overflow-hidden">
+                   <img src="https://1.bp.blogspot.com/-YgbxQPI1m5c/XRohSErVLjI/AAAAAAAABPY/M0khJiElzR0Bv4BcsZipDUZGEsHEAbXswCLcBGAs/s1600/slata%2Bm%25C3%25A9chouia%2B%25C3%25A0%2Bl%2527ancienne%2B04.jpg" alt="">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Slata Mechweya</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm mb-4">Chickpea soup typically eaten for breakfast.</p>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            
+    </section>
+
+    <!-- Culture & Art Section -->
+    <section id="culture" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white">Culture & Art</h2>
+            
+            <!-- Music Section -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white">Music</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Music Genre Card -->
+                    <div class="bg-white dark:bg-gray-700 rounded-xl shadow p-4 text-center culture-card">
+                        <div class="w-16 h-16 bg-amber-100 dark:bg-amber-900 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-music text-amber-600"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Malouf</h4>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Traditional Andalusian music with Tunisian influences.</p>
+                    </div>
+                    <!-- Music Genre Card -->
+                    <div class="bg-white dark:bg-gray-700 rounded-xl shadow p-4 text-center culture-card">
+                        <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-drum text-blue-600"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Mezwed</h4>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Folk music featuring the mezoued (bagpipe) instrument.</p>
+                    </div>
+                    
+                    <!-- Music Genre Card -->
+                    <div class="bg-white dark:bg-gray-700 rounded-xl shadow p-4 text-center culture-card">
+                        <div class="w-16 h-16 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-guitar text-green-600"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Rai</h4>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Popular music genre with Algerian origins, popular in Tunisia.</p>
+                    </div>
+                    
+                    <!-- Music Genre Card -->
+                    <div class="bg-white dark:bg-gray-700 rounded-xl shadow p-4 text-center culture-card">
+                        <div class="w-16 h-16 bg-purple-100 dark:bg-purple-900 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-microphone-alt text-purple-600"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-gray-800 dark:text-white">Modern Tunisian Rap</h4>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm">Contemporary Tunisian hip-hop addressing social issues.</p>
+                    </div>
+                </div>
+            </div>            
+        </div>
+    </section>
+
+    <!-- Tunisian Dialect Section -->
+    <section id="dialect" class="py-16 bg-white dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+
+            <!-- Mini Lessons -->
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-6 text-center text-gray-800 dark:text-white">Learn Tunisian Arabic</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Lesson Card -->
+                    <div class="bg-amber-50 dark:bg-amber-900/20 rounded-xl p-6 culture-card">
+                        <h4 class="font-bold text-lg mb-3 text-gray-800 dark:text-white">Greetings & Basics</h4>
+                        <ul class="space-y-2 text-gray-600 dark:text-gray-300">
+                            <li class="flex justify-between">
+                                <span>Hello</span>
+                                <span class="language-arabic font-bold">أهلاً</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Thank you</span>
+                                <span class="language-arabic font-bold">يعيشك</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>How are you?</span>
+                                <span class="language-arabic font-bold">لباس ؟</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Lesson Card -->
+                    <div class="bg-blue-50 dark:bg-blue-900/20 rounded-xl p-6 culture-card">
+                        <h4 class="font-bold text-lg mb-3 text-gray-800 dark:text-white">Food & Dining</h4>
+                        <ul class="space-y-2 text-gray-600 dark:text-gray-300">
+                            <li class="flex justify-between">
+                                <span>I'm hungry</span>
+                                <span class="language-arabic font-bold">جيعان</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>It's delicious</span>
+                                <span class="language-arabic font-bold">بنينة</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Water</span>
+                                <span class="language-arabic font-bold">ماء</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Volunteer Section -->
+    <section id="volunteer" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white">Get Involved with TunisSpirit</h2>
+                
+                <div class="bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8 mb-12">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Our Mission</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6">
+                        TunisSpirit is a non-profit, youth-driven initiative dedicated to celebrating Tunisia's rich heritage, 
+                        promoting its image globally, and preserving its cultural legacy for future generations.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        We believe in the power of digital platforms to connect people with culture, and we're committed to 
+                        providing an authentic, inspiring experience of Tunisia for both locals and international visitors.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <h1 class="text-2xl font-extrabold">
+                            <span class="text-red-600">Tunis</span><span class="text-white">Spirit</span>
+                        </h1>
+                    </div>
+                    <p class="text-gray-400">The Soul of Tunisia - A initiative</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Explore</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#governorates" class="hover:text-white transition">Governorates</a></li>
+                        <li><a href="#history" class="hover:text-white transition">History</a></li>
+                        <li><a href="#cuisine" class="hover:text-white transition">Cuisine</a></li>
+                        <li><a href="#map" class="hover:text-white transition">Map</a></li>
+                    </ul>
+                </div>
+                
+                
+                
+                <div>
+                    <h4 class="font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/1d_em_gr/?igsh=NWR2cW01ZGVsNGR5#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <p>@adem</p>
+                        <a href="https://www.instagram.com/3abd__ou_?igsh=OGFzaHR2blxbXN4" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <p>@abdou</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 TunisSpirit. All rights reserved. This Websit maked By Adem Grira and Abdama Fatnasi.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
